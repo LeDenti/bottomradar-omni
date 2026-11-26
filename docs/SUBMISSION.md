@@ -3,8 +3,7 @@
 > **Pour Julien.** Le dépôt se fait sur dorahacks.io/hackathon/reactive-omni-buildathon, avec ton compte
 > DoraHacks. Date limite : **5/12 à 21:00 (Paris)** = 20:00 UTC. Piste : **Set It and Forget It**.
 > Ce texte ne contient AUCUN de tes réglages : seulement les valeurs d'exemple de la démo.
-> Les TODO se remplissent après la course sur testnet (26/11), la vidéo et la publication du dépôt GitHub
-> (avec ton accord).
+> Dépôt GitHub et vidéo publiés le 26/11 avec l'accord de Julien.
 
 ---
 
@@ -44,7 +43,7 @@ Why it is a tool I keep running: it keeps working when my VPS, my laptop and I a
 **Latency (measured, wall clock):** origin swap mined → react seen on Lasna: median 1.72 s (58 events); origin swap → callback trade seen on Base Sepolia: median 1.75 s (6 loops, max 7.60 s). The sale returned +34.63 tUSD on 130 invested.
 
 **Links:**
-- GitHub (public, MIT): TODO github.com/LeDenti/bottomradar-omni
-- Demo video (< 3 min): TODO
+- GitHub (public, MIT): https://github.com/LeDenti/bottomradar-omni
+- Demo video (2:18): https://youtu.be/hh8NNqeRxO0
 
 **Prior work:** the idea comes from my existing off-chain bots (not included, settings not published). Every line of code in the repository was written during the buildathon.

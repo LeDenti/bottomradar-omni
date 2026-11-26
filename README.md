@@ -1,6 +1,8 @@
 # BottomRadar Omni — a trading bot's rule, without the bot
 
-**Track: Set It and Forget It.** A reactive contract on Reactive Omni that runs a
+**Track: Set It and Forget It.** · **Demo video (2:18): https://youtu.be/hh8NNqeRxO0**
+
+A reactive contract on Reactive Omni that runs a
 buy-the-bottom ladder on a Uniswap V2 pool on Base Sepolia. No server, no keeper, no key
 online. It builds candles and an RSI on-chain, ladders in as the market falls, re-engages
 on crashes, and sells only above cost.
